@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Control Carro HM-10 + Arduino</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:," />
+
+  <!-- p5.js + p5.ble.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <script src="https://unpkg.com/p5ble@0.0.7/dist/p5.ble.js" type="text/javascript"></script>
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <h1>Control Carro HM-10</h1>
+      <p class="hint">Conecta el HM-10 por Bluetooth BLE y envía comandos al Arduino.</p>
+
+      <div id="canvas-holder"></div>
+
+      <div class="connection-row">
+        <button id="connectBtn">Conectar HM-10</button>
+        <button id="disconnectBtn" class="secondary">Desconectar</button>
+      </div>
+
+      <p id="status" class="status disconnected">Desconectado</p>
+
+      <div class="controls">
+        <button class="control empty" disabled></button>
+        <button class="control" data-command="F">▲</button>
+        <button class="control empty" disabled></button>
+
+        <button class="control" data-command="L">◀</button>
+        <button class="control stop" data-command="S">■</button>
+        <button class="control" data-command="R">▶</button>
+
+        <button class="control empty" disabled></button>
+        <button class="control" data-command="B">▼</button>
+        <button class="control empty" disabled></button>
+      </div>
+
+      <button class="control turn360" data-command="U">360°</button>
+      <button class="control turn180" data-command="V">180°</button>
+
+      <section class="notes">
+        <h2>Comandos</h2>
+        <p><strong>F</strong> avanzar, <strong>B</strong> retroceder, <strong>L</strong> izquierda, <strong>R</strong> derecha, <strong>S</strong> detener.</p>
+        <p>También puedes usar teclado: W/↑, S/↓, A/←, D/→ y barra espaciadora para detener.</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
