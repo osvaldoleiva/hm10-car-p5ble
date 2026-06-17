@@ -2,6 +2,10 @@
 
 Proyecto HTML5/p5.js/p5.ble.js para controlar un carro con Arduino Uno, shield puente H y módulo BLE HM-10.
 
+## GH Pages
+
+https://osvaldoleiva.github.io/hm10-car-p5ble/index.html
+
 ## Archivos
 
 - `index.html`: interfaz web.
